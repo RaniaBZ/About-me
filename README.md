@@ -21,6 +21,7 @@ I'm a **GenAI / LLM Engineer** based in Hyderabad, India. I build production LLM
 |---|---|
 | **LLMs & GenAI** | OpenAI (GPT-4o family), Gemini, Claude, Qwen, SQLCoder, Whisper, IndicTrans2; prompt engineering, RAG, hybrid search, query routing, LLM evaluation |
 | **Agents & frameworks** | OpenAI Agents SDK, CrewAI, LangChain, LangGraph, LlamaIndex, Pydantic AI, MCP |
+| **Fine-tuning & vision** | PyTorch, PEFT (LoRA), timm, Hugging Face Datasets, Vision Transformers, evaluation with confidence intervals and calibration |
 | **Retrieval** | ChromaDB, FAISS, BM25, embeddings, Reciprocal Rank Fusion, Tesseract OCR |
 | **Serving & MLOps** | GGUF model serving, OpenAI-compatible endpoints, Langfuse, LangSmith, OpenTelemetry, Prometheus/Grafana, Docker, Jenkins, AWS |
 | **Backend & data** | Python, FastAPI, Flask, Redis, PostgreSQL, Oracle, MySQL |
@@ -30,6 +31,7 @@ I'm a **GenAI / LLM Engineer** based in Hyderabad, India. I build production LLM
 | Project | What it is |
 |---|---|
 | **[research-agents](https://github.com/RaniaBZ/research-agents)** | Multi-agent research assistant on the OpenAI Agents SDK. Planner, researcher, writer and critic agents produce cited reports, with SSRF-safe fetching, citation validation, a human-approval gate and a Streamlit UI. On a 10-question seed set it published 5 of 6 research reports with valid citations and blocked 2 of 2 unsafe requests. |
+| **[Indian-food-classifier](https://github.com/RaniaBZ/Indian-food-classifier)** | Fine-tuned a Vision Transformer (ViT-Small) on 15 Indian dishes with LoRA (2.1% of parameters trained), compared with a frozen baseline and full fine-tuning: 94.7% to 97.7% test accuracy, matching full fine-tuning. Includes error analysis, confidence-based abstention and a Gradio demo. |
 | _More coming_ | Scheduled research monitoring with email alerts, and further short projects. |
 
 > My professional work (NL-to-SQL analytics and enterprise document Q&A) is proprietary, so it is not on GitHub. Happy to walk through the design in an interview.
