@@ -29,7 +29,7 @@ I'm a **GenAI / LLM Engineer** based in Hyderabad, India. I build production LLM
 
 | Project | What it is |
 |---|---|
-| **[research-crew](https://github.com/RaniaBZ/research-crew)** | Multi-agent research assistant (OpenAI Agents SDK, also built in CrewAI). Planner, researcher, writer and critic agents produce cited reports, with SSRF-safe fetching, citation validation, a human-approval gate and an evaluation harness. |
+| **[research-agents](https://github.com/RaniaBZ/research-agents)** | Multi-agent research assistant on the OpenAI Agents SDK. Planner, researcher, writer and critic agents produce cited reports, with SSRF-safe fetching, citation validation, a human-approval gate and a Streamlit UI. On a 10-question seed set it published 5 of 6 research reports with valid citations and blocked 2 of 2 unsafe requests. |
 | _More coming_ | Scheduled research monitoring with email alerts, and further short projects. |
 
 > My professional work (NL-to-SQL analytics and enterprise document Q&A) is proprietary, so it is not on GitHub. Happy to walk through the design in an interview.
