@@ -43,7 +43,7 @@ I'm a **GenAI / LLM Engineer** based in Hyderabad, India. I build production LLM
 ## 📫 How to Reach Me
 
 - ✉️ Email: [raniabinthzubair@gmail.com](mailto:raniabinthzubair@gmail.com)
-- 💼 LinkedIn: _add your profile link here_
+- 💼 LinkedIn: https://in.linkedin.com/in/rania-binth-zubair-1275a725b
 
 ## 😄 Fun fact
 
