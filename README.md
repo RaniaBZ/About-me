@@ -12,7 +12,7 @@ I'm a **GenAI / LLM Engineer** based in Hyderabad, India. I build production LLM
 
 - 🔭 **Working on:** multi-agent systems with human approval gates, scheduled monitoring agents with alerts, and LLM evaluation.
 - 💼 **Experience:** ~2 years building LLM products at a software company in Hyderabad, from NL-to-SQL analytics to document Q&A (RAG), served on both hosted APIs and self-hosted open-source models.
-- 🌱 **Learning:** agent orchestration (LangGraph, CrewAI), MCP, reranking, and LLM-as-judge evaluation.
+- 🌱 **Learning:** agent orchestration (LangGraph), reranking, and LLM-as-judge evaluation.
 - 🌐 **Interested in:** Indic-language AI (Hindi, Telugu, Gujarati), speech, and trustworthy, cited answers.
 
 ## 🛠️ Tech Stack
@@ -33,7 +33,8 @@ I'm a **GenAI / LLM Engineer** based in Hyderabad, India. I build production LLM
 | **[research-agents](https://github.com/RaniaBZ/research-agents)** | Multi-agent research assistant on the OpenAI Agents SDK. Planner, researcher, writer and critic agents produce cited reports, with SSRF-safe fetching, citation validation, a human-approval gate and a Streamlit UI. On a 10-question seed set it published 5 of 6 research reports with valid citations and blocked 2 of 2 unsafe requests. |
 | **[Indian-food-classifier](https://github.com/RaniaBZ/Indian-food-classifier)** | Fine-tuned a Vision Transformer (ViT-Small) on 15 Indian dishes with LoRA (2.1% of parameters trained), compared with a frozen baseline and full fine-tuning: 94.7% to 97.7% test accuracy, matching full fine-tuning. Includes error analysis, confidence-based abstention and a Gradio demo. |
 | **[expense-mcp-server](https://github.com/RaniaBZ/expense-mcp-server)** | An MCP (Model Context Protocol) server that lets an AI assistant record and query personal expenses in rupees. Three typed tools, input validation with clear errors, exact money handling, a read-only mode, and 82 tests that pass on Linux and Windows, including a real stdio session. |
-| _More coming_ | Scheduled research monitoring with email alerts, and further short projects. |
+| **[release-watch](https://github.com/RaniaBZ/release-watch)** | A scheduled CrewAI crew that watches GitHub releases of agent frameworks and emails only breaking changes and security fixes. An analyst agent must quote the release notes, and code drops any finding it cannot verify. On 21 hand-labelled real releases it classified 20 correctly, including cases a keyword search gets wrong. Runs daily on GitHub Actions. |
+| _More coming_ | Further short projects. |
 
 > My professional work (NL-to-SQL analytics and enterprise document Q&A) is proprietary, so it is not on GitHub. Happy to walk through the design in an interview.
 
