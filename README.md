@@ -19,7 +19,7 @@ I'm a **GenAI / LLM Engineer** based in Hyderabad, India. I build production LLM
 
 | Area | Tools |
 |---|---|
-| **LLMs & GenAI** | OpenAI (GPT-4o family), Gemini, Claude, Qwen, SQLCoder, Whisper, IndicTrans2; prompt engineering, RAG, hybrid search, query routing, LLM evaluation |
+| **LLMs & GenAI** | OpenAI, Gemini, Claude, Qwen, SQLCoder, Whisper, IndicTrans2; prompt engineering, RAG, hybrid search, query routing, LLM evaluation |
 | **Agents & frameworks** | OpenAI Agents SDK, CrewAI, LangChain, LangGraph, LlamaIndex, Pydantic AI, MCP servers |
 | **Fine-tuning & vision** | PyTorch, PEFT (LoRA), timm, Hugging Face Datasets, Vision Transformers, evaluation with confidence intervals and calibration |
 | **Retrieval** | ChromaDB, FAISS, BM25, embeddings, Reciprocal Rank Fusion, Tesseract OCR |
